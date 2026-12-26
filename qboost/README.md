@@ -1,5 +1,11 @@
 # Notes
 
+## References
+
+- https://youtu.be/5Y3slnSx0wI
+- https://quantumcomputinginc.com/learn/module/understanding-qubos/qboost-formulation
+- https://tutorial.openjij.org/en/tutorial/machine_learning/qboost.html
+
 ##  Dataset
 Cat and Dog: https://www.kaggle.com/datasets/bhavikjikadara/dog-and-cat-classification-datasets
 
