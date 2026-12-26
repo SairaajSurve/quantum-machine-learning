@@ -1,0 +1,6 @@
+__pycache__
+.venv
+artifacts
+qboost/src/qc/*.csv
+qboost/data/
+qboost/src/ml/models

@@ -1,0 +1,15 @@
+--index-url https://download.pytorch.org/whl/cu126
+--extra-index-url https://pypi.org/simple
+torch==2.14.0
+torchvision
+joblib
+qiskit>=2.0,<3.0
+numpy>=1.26
+ipykernel
+qiskit-aer
+joblib
+Pillow
+scikit-image
+scikit-learn
+tqdm
+pandas
